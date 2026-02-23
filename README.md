@@ -7,41 +7,39 @@
 [![GitHub stars](https://img.shields.io/github/stars/niken112/BackupVps?style=for-the-badge&logo=github&color=yellow)](https://github.com/niken112/BackupVps/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/niken112/BackupVps?style=for-the-badge&logo=github&color=blue)](https://github.com/niken112/BackupVps/network)
 [![GitHub issues](https://img.shields.io/github/issues/niken112/BackupVps?style=for-the-badge&logo=github&color=red)](https://github.com/niken112/BackupVps/issues)
-[![GitHub license](https://img.shields.io/github/license/niken112/BackupVps?style=for-the-badge&logo=github&color=green)](https://github.com/niken112/BackupVps/blob/main/LICENSE)
 
 ---
 
-### 🌈 *Warna background berubah setiap kali di-refresh!* 🌈
+### 🌈 *WARNA BERUBAH SETIAP DI-REFRESH* 🌈
 
-</div>
+---
 
-<!-- BACKGROUND BERUBAH WARNA DENGAN JAVASCRIPT -->
-<div id="background-container" style="padding: 30px; border-radius: 20px; transition: background 0.5s ease; text-align: center; color: white; font-weight: bold;">
-  
-## 📡 **SalmanCloud** — *Personal Cloud Server dari HP Bekas*
+<!-- BACKGROUND ANIMASI DENGAN CSS -->
+<div align="center" style="
+  padding: 30px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #667eea, #764ba2, #f093fb, #4facfe, #43e97b);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+">
+
+## 📡 **SalmanCloud**  
+### *Personal Cloud Server dari HP Bekas*
 
 **Transformasi HP bekas jadi server pribadi 24/7 dengan fitur lengkap!**
 
 </div>
 
-<script>
-// SCRIPT UNTUK BACKGROUND BERUBAH WARNA
-const colors = [
-  'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
-  'linear-gradient(135deg, #f093fb 0%, #f5576c 100%)',
-  'linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)',
-  'linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)',
-  'linear-gradient(135deg, #fa709a 0%, #fee140 100%)',
-  'linear-gradient(135deg, #30cfd0 0%, #330867 100%)',
-  'linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)',
-  'linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%)',
-  'linear-gradient(135deg, #f6d365 0%, #fda085 100%)',
-  'linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%)'
-];
-
-const randomColor = colors[Math.floor(Math.random() * colors.length)];
-document.getElementById('background-container').style.background = randomColor;
-</script>
+<style>
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+</style>
 
 ---
 
@@ -56,18 +54,6 @@ document.getElementById('background-container').style.background = randomColor;
 | 🔄 **Auto Boot** | Service nyala otomatis pas HP restart |
 | 📊 **Monitor 24/7** | Auto recovery kalo ada service mati |
 | 🗿 **Storage HP** | 64 GB + SD card untuk backup |
-
----
-
-## 📸 **Screenshoot**
-
-<div align="center">
-  
-| Bot Telegram | Web Uploads | SSH Access |
-|--------------|-------------|------------|
-| <img src="https://via.placeholder.com/200x400.png?text=Bot+Chat" width="200"/> | <img src="https://via.placeholder.com/400x200.png?text=File+Manager" width="400"/> | <img src="https://via.placeholder.com/400x200.png?text=SSH+Terminal" width="400"/> |
-
-</div>
 
 ---
 
@@ -88,18 +74,6 @@ chmod +x *.sh
 # Cek status
 ./salmancloud.sh status
 ```
-
----
-
-📋 Commands
-
-Perintah Fungsi
-./salmancloud.sh start Start semua service
-./salmancloud.sh stop Stop semua service
-./salmancloud.sh restart Restart semua service
-./salmancloud.sh status Cek status server
-./salmancloud.sh log Lihat log bot
-./salmancloud.sh files Lihat daftar file
 
 ---
 
@@ -138,8 +112,6 @@ https://salmancloud.serveo.net/Uploads/
 
 📊 Status Terakhir
 
-<div align="center">
-
 Komponen Status
 🤖 Bot ✅ Running
 🔐 SSH ✅ Running
@@ -148,27 +120,14 @@ Komponen Status
 🌍 Web ✅ Running
 📁 Files 10+ files
 
-</div>
-
 ---
-
-🗿 Dibuat oleh
 
 <div align="center">
 
-Yang Mulia RICC & Salman
-
-https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white
-https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white
+⭐ Jangan lupa kasih star! ⭐
 
 🔥 Dari HP bekas, jadi server tangguh! 🔥
 
-</div>
-
----
-
-<div align="center">
-
-⭐ Jangan lupa kasih star ya! ⭐
+🗿 Dibuat oleh Yang Mulia RICC & Salman
 
 </div>
