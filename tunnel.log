@@ -1,0 +1,378 @@
+nohup: ignoring input
+[Mon Feb 23 13:23:10 WIB 2026] Starting tunnel...
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+[32mForwarding SSH traffic from salmancloud:22
+[0mTo connect from a remote host: ssh -J serveo.net user@salmancloud
+[33mTo request a particular subdomain, you first need to generate a key. Use the command
+ssh-keygen to generate your key. For more information about generating and using
+ssh keys, see https://www.ssh.com/academy/ssh/keygen. Once you've generated a key,
+try again, and these instructions will be replaced with instructions on how to
+register your key with serveo.
+[0m
+[32mForwarding HTTP traffic from https://04616ffd194cb842-125-165-89-190.serveousercontent.com
+[0mTimeout, server serveo.net not responding.
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+[32mForwarding SSH traffic from salmancloud:22
+[0mTo connect from a remote host: ssh -J serveo.net user@salmancloud
+[33mTo request a particular subdomain, you first need to generate a key. Use the command
+ssh-keygen to generate your key. For more information about generating and using
+ssh keys, see https://www.ssh.com/academy/ssh/keygen. Once you've generated a key,
+try again, and these instructions will be replaced with instructions on how to
+register your key with serveo.
+[0m
+[32mForwarding HTTP traffic from https://98b5c38777b1f95c-125-165-89-190.serveousercontent.com
+[0m[33mPort forwarding for 98b5c38777b1f95c-125-165-89-190.serveousercontent.com expired
+[0mTimeout, server serveo.net not responding.
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Connection timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Connection timed out during banner exchange
+Connection to 5.255.123.12 port 22 timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Connection timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Connection to 5.255.123.12 port 22 timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+[32mForwarding SSH traffic from salmancloud:22
+[0mTo connect from a remote host: ssh -J serveo.net user@salmancloud
+[33mTo request a particular subdomain, you first need to generate a key. Use the command
+ssh-keygen to generate your key. For more information about generating and using
+ssh keys, see https://www.ssh.com/academy/ssh/keygen. Once you've generated a key,
+try again, and these instructions will be replaced with instructions on how to
+register your key with serveo.
+[0m
+[32mForwarding HTTP traffic from https://d648248988979f7c-125-165-89-190.serveousercontent.com
+[0mTimeout, server serveo.net not responding.
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+[32mForwarding SSH traffic from salmancloud:22
+[0mTo connect from a remote host: ssh -J serveo.net user@salmancloud
+[33mTo request a particular subdomain, you first need to generate a key. Use the command
+ssh-keygen to generate your key. For more information about generating and using
+ssh keys, see https://www.ssh.com/academy/ssh/keygen. Once you've generated a key,
+try again, and these instructions will be replaced with instructions on how to
+register your key with serveo.
+[0m
+[32mForwarding HTTP traffic from https://a273fcaedb129365-125-165-89-190.serveousercontent.com
+[0mTimeout, server serveo.net not responding.
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+[32mForwarding SSH traffic from salmancloud:22
+[0mTo connect from a remote host: ssh -J serveo.net user@salmancloud
+[33mTo request a particular subdomain, you first need to generate a key. Use the command
+ssh-keygen to generate your key. For more information about generating and using
+ssh keys, see https://www.ssh.com/academy/ssh/keygen. Once you've generated a key,
+try again, and these instructions will be replaced with instructions on how to
+register your key with serveo.
+[0m
+[32mForwarding HTTP traffic from https://979a86f5a5293acb-125-165-89-190.serveousercontent.com
+[0m[33mPort forwarding for 979a86f5a5293acb-125-165-89-190.serveousercontent.com expired
+[0mTimeout, server serveo.net not responding.
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Connection timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Connection timed out during banner exchange
+Connection to 5.255.123.12 port 22 timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+[32mForwarding SSH traffic from salmancloud:22
+[0mTo connect from a remote host: ssh -J serveo.net user@salmancloud
+[33mTo request a particular subdomain, you first need to generate a key. Use the command
+ssh-keygen to generate your key. For more information about generating and using
+ssh keys, see https://www.ssh.com/academy/ssh/keygen. Once you've generated a key,
+try again, and these instructions will be replaced with instructions on how to
+register your key with serveo.
+[0m
+[32mForwarding HTTP traffic from https://97e1abac9c99b2cd-125-165-89-190.serveousercontent.com
+[0mTimeout, server serveo.net not responding.
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Connection timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Connection to 5.255.123.12 port 22 timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Connection timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Connection timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+[32mForwarding SSH traffic from salmancloud:22
+[0mTo connect from a remote host: ssh -J serveo.net user@salmancloud
+[33mTo request a particular subdomain, you first need to generate a key. Use the command
+ssh-keygen to generate your key. For more information about generating and using
+ssh keys, see https://www.ssh.com/academy/ssh/keygen. Once you've generated a key,
+try again, and these instructions will be replaced with instructions on how to
+register your key with serveo.
+[0m
+[32mForwarding HTTP traffic from https://3334bf5df419691f-125-165-89-190.serveousercontent.com
+[0mTimeout, server serveo.net not responding.
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Connection to 5.255.123.12 port 22 timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+[32mForwarding SSH traffic from salmancloud:22
+[0mTo connect from a remote host: ssh -J serveo.net user@salmancloud
+[33mTo request a particular subdomain, you first need to generate a key. Use the command
+ssh-keygen to generate your key. For more information about generating and using
+ssh keys, see https://www.ssh.com/academy/ssh/keygen. Once you've generated a key,
+try again, and these instructions will be replaced with instructions on how to
+register your key with serveo.
+[0m
+[32mForwarding HTTP traffic from https://a33056c3f8495498-125-165-89-190.serveousercontent.com
+[0mTimeout, server serveo.net not responding.
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Connection timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Connection timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Connection to 5.255.123.12 port 22 timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Connection timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+[32mForwarding SSH traffic from salmancloud:22
+[0mTo connect from a remote host: ssh -J serveo.net user@salmancloud
+[33mTo request a particular subdomain, you first need to generate a key. Use the command
+ssh-keygen to generate your key. For more information about generating and using
+ssh keys, see https://www.ssh.com/academy/ssh/keygen. Once you've generated a key,
+try again, and these instructions will be replaced with instructions on how to
+register your key with serveo.
+[0m
+[32mForwarding HTTP traffic from https://9ddf8966e880efdf-125-165-89-190.serveousercontent.com
+[0mTimeout, server serveo.net not responding.
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+[32mForwarding SSH traffic from salmancloud:22
+[0mTo connect from a remote host: ssh -J serveo.net user@salmancloud
+[33mTo request a particular subdomain, you first need to generate a key. Use the command
+ssh-keygen to generate your key. For more information about generating and using
+ssh keys, see https://www.ssh.com/academy/ssh/keygen. Once you've generated a key,
+try again, and these instructions will be replaced with instructions on how to
+register your key with serveo.
+[0m
+[32mForwarding HTTP traffic from https://fe1cc8d71904709c-125-165-89-190.serveousercontent.com
+[0mTimeout, server serveo.net not responding.
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Connection timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Connection timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Connection timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+[32mForwarding SSH traffic from salmancloud:22
+[0mTo connect from a remote host: ssh -J serveo.net user@salmancloud
+[33mTo request a particular subdomain, you first need to generate a key. Use the command
+ssh-keygen to generate your key. For more information about generating and using
+ssh keys, see https://www.ssh.com/academy/ssh/keygen. Once you've generated a key,
+try again, and these instructions will be replaced with instructions on how to
+register your key with serveo.
+[0m
+[32mForwarding HTTP traffic from https://fb2cd1e015647b0d-125-165-89-190.serveousercontent.com
+[0mTimeout, server serveo.net not responding.
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Connection timed out during banner exchange
+Connection to 5.255.123.12 port 22 timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Connection timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+[32mForwarding SSH traffic from salmancloud:22
+[0mTo connect from a remote host: ssh -J serveo.net user@salmancloud
+[33mTo request a particular subdomain, you first need to generate a key. Use the command
+ssh-keygen to generate your key. For more information about generating and using
+ssh keys, see https://www.ssh.com/academy/ssh/keygen. Once you've generated a key,
+try again, and these instructions will be replaced with instructions on how to
+register your key with serveo.
+[0m
+[32mForwarding HTTP traffic from https://06fc1532315e3b0e-125-165-89-190.serveousercontent.com
+[0mTimeout, server serveo.net not responding.
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+[32mForwarding SSH traffic from salmancloud:22
+[0mTo connect from a remote host: ssh -J serveo.net user@salmancloud
+[33mTo request a particular subdomain, you first need to generate a key. Use the command
+ssh-keygen to generate your key. For more information about generating and using
+ssh keys, see https://www.ssh.com/academy/ssh/keygen. Once you've generated a key,
+try again, and these instructions will be replaced with instructions on how to
+register your key with serveo.
+[0m
+[32mForwarding HTTP traffic from https://1b323fe3bde3b7fc-125-165-89-190.serveousercontent.com
+[0mTimeout, server serveo.net not responding.
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Connection timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Connection timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Connection to 5.255.123.12 port 22 timed out
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+[32mForwarding SSH traffic from salmancloud:22
+[0mTo connect from a remote host: ssh -J serveo.net user@salmancloud
+[33mTo request a particular subdomain, you first need to generate a key. Use the command
+ssh-keygen to generate your key. For more information about generating and using
+ssh keys, see https://www.ssh.com/academy/ssh/keygen. Once you've generated a key,
+try again, and these instructions will be replaced with instructions on how to
+register your key with serveo.
+[0m
+[32mForwarding HTTP traffic from https://34fbecc25da772e0-125-165-89-190.serveousercontent.com
+[0mTimeout, server serveo.net not responding.
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh_dispatch_run_fatal: Connection to 5.255.123.12 port 22: Software caused connection abort
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Network is unreachable
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Network is unreachable
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+[32mForwarding SSH traffic from salmancloud:22
+[0mTo connect from a remote host: ssh -J serveo.net user@salmancloud
+[33mTo request a particular subdomain, you first need to generate a key. Use the command
+ssh-keygen to generate your key. For more information about generating and using
+ssh keys, see https://www.ssh.com/academy/ssh/keygen. Once you've generated a key,
+try again, and these instructions will be replaced with instructions on how to
+register your key with serveo.
+[0m
+[32mForwarding HTTP traffic from https://0bfe6ca3236c2978-125-165-89-190.serveousercontent.com
+[0mRead from remote host serveo.net: Software caused connection abort
+client_loop: send disconnect: Broken pipe
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+[32mForwarding SSH traffic from salmancloud:22
+[0mTo connect from a remote host: ssh -J serveo.net user@salmancloud
+[33mTo request a particular subdomain, you first need to generate a key. Use the command
+ssh-keygen to generate your key. For more information about generating and using
+ssh keys, see https://www.ssh.com/academy/ssh/keygen. Once you've generated a key,
+try again, and these instructions will be replaced with instructions on how to
+register your key with serveo.
+[0m
+[32mForwarding HTTP traffic from https://2b257feca3132a46-125-165-89-190.serveousercontent.com
+[0mRead from remote host serveo.net: Software caused connection abort
+client_loop: send disconnect: Broken pipe
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Network is unreachable
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Network is unreachable
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh_dispatch_run_fatal: Connection to 5.255.123.12 port 22: Software caused connection abort
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+[32mForwarding SSH traffic from salmancloud:22
+[0mTo connect from a remote host: ssh -J serveo.net user@salmancloud
+[33mTo request a particular subdomain, you first need to generate a key. Use the command
+ssh-keygen to generate your key. For more information about generating and using
+ssh keys, see https://www.ssh.com/academy/ssh/keygen. Once you've generated a key,
+try again, and these instructions will be replaced with instructions on how to
+register your key with serveo.
+[0m
+[32mForwarding HTTP traffic from https://e5451fe3f10dda0b-114-10-31-206.serveousercontent.com
+[0mRead from remote host serveo.net: Software caused connection abort
+client_loop: send disconnect: Broken pipe
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Network is unreachable
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+ssh: connect to host serveo.net port 22: Network is unreachable
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+/data/data/com.termux/files/usr/bin/ssh: Could not resolve hostname serveo.net: No address associated with hostname
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+Error: remote port forwarding failed for listen port 22
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+[32mForwarding SSH traffic from salmancloud:22
+[0mTo connect from a remote host: ssh -J serveo.net user@salmancloud
+[33mTo request a particular subdomain, you first need to generate a key. Use the command
+ssh-keygen to generate your key. For more information about generating and using
+ssh keys, see https://www.ssh.com/academy/ssh/keygen. Once you've generated a key,
+try again, and these instructions will be replaced with instructions on how to
+register your key with serveo.
+[0m
+[32mForwarding HTTP traffic from https://8d5ca12852a9581c-125-165-89-190.serveousercontent.com
+[0m
